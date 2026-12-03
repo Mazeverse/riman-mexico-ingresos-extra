@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riman-mexico-ingresos-extra.pages.dev/sitemap.xml
